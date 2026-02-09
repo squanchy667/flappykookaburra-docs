@@ -20,11 +20,11 @@ Each task specifies a recommended agent type. When starting work, spin up an age
 
 | ID | Task | Agent Type | Depends On | Status |
 |----|------|-----------|------------|--------|
-| T001 | [Unity Project Setup](tasks/phase-1/T001-unity-project-setup.md) | setup-agent | — | PENDING |
-| T002 | [GameManager Singleton](tasks/phase-1/T002-game-manager-singleton.md) | systems-agent | T001 | PENDING |
-| T003 | [ScriptableObject Definitions](tasks/phase-1/T003-scriptable-object-definitions.md) | systems-agent | T001 | PENDING |
-| T004 | [Object Pool Utility](tasks/phase-1/T004-object-pool.md) | systems-agent | T001 | PENDING |
-| T005 | [Camera Setup and World Bounds](tasks/phase-1/T005-camera-and-bounds.md) | systems-agent | T001 | PENDING |
+| T001 | [Unity Project Setup](tasks/phase-1/T001-unity-project-setup.md) | setup-agent | — | DONE |
+| T002 | [GameManager Singleton](tasks/phase-1/T002-game-manager-singleton.md) | systems-agent | T001 | DONE |
+| T003 | [ScriptableObject Definitions](tasks/phase-1/T003-scriptable-object-definitions.md) | systems-agent | T001 | DONE |
+| T004 | [Object Pool Utility](tasks/phase-1/T004-object-pool.md) | systems-agent | T001 | DONE |
+| T005 | [Camera Setup and World Bounds](tasks/phase-1/T005-camera-and-bounds.md) | systems-agent | T001 | DONE |
 
 ## Phase 2 — Core Gameplay
 
