@@ -30,10 +30,10 @@ Each task specifies a recommended agent type. When starting work, spin up an age
 
 | ID | Task | Agent Type | Depends On | Status |
 |----|------|-----------|------------|--------|
-| T006 | [Player Controller (Kookaburra)](tasks/phase-2/T006-player-controller.md) | gameplay-agent | T002, T003, T005 | PENDING |
-| T007 | [Score Manager](tasks/phase-2/T007-score-manager.md) | systems-agent | T002 | PENDING |
-| T008 | [Obstacle Spawner and Obstacles](tasks/phase-2/T008-obstacle-spawner.md) | gameplay-agent | T002, T003, T004, T005, T007 | PENDING |
-| T009 | [Basic UI (Menu, HUD, Game Over)](tasks/phase-2/T009-basic-ui.md) | ui-agent | T002, T007 | PENDING |
+| T006 | [Player Controller (Kookaburra)](tasks/phase-2/T006-player-controller.md) | gameplay-agent | T002, T003, T005 | DONE |
+| T007 | [Score Manager](tasks/phase-2/T007-score-manager.md) | systems-agent | T002 | DONE |
+| T008 | [Obstacle Spawner and Obstacles](tasks/phase-2/T008-obstacle-spawner.md) | gameplay-agent | T002, T003, T004, T005, T007 | DONE |
+| T009 | [Basic UI (Menu, HUD, Game Over)](tasks/phase-2/T009-basic-ui.md) | ui-agent | T002, T007 | DONE |
 
 ## Phase 3 — Polish
 

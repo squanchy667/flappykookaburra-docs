@@ -14,3 +14,11 @@ All notable changes to FlappyKookaburra will be documented in this file.
 - T003: ScriptableObject definitions (BirdStats, DifficultyConfig, AudioConfig) — DONE
 - T004: Generic object pool utility — DONE
 - T005: WorldBounds utility for camera-based boundaries — DONE
+
+## [2026-02-09] Phase 2, Batch 1
+- T006: Player controller with tap-to-flap mechanics — DONE
+- T007: Score manager with high score persistence — DONE
+
+## [2026-02-09] Phase 2, Batch 2
+- T008: Obstacle spawner with object pooling and score zones — DONE
+- T009: Basic UI with menu, HUD, and game over screens — DONE
