@@ -6,6 +6,19 @@ All notable changes to FlappyKookaburra will be documented in this file.
 
 <!-- Entries added automatically by /sync-docs and /execute-phase -->
 
+## [2026-02-09] Editor Integration Fixes
+
+### Bug Fixes
+- Fixed invisible pipe obstacles — scaled pipe transforms to (3, 5, 1) to match `_pipeHeight = 20f` sprite-to-physics mapping
+- Added ground (y=-6) and ceiling (y=6) colliders so bird dies when leaving screen bounds
+- Added missing packages to manifest.json: `com.unity.ugui`, `com.unity.textmeshpro`, `com.unity.test-framework`
+- Fixed test assembly definitions — created `FlappyKookaburra.asmdef` so tests can reference game code
+- Removed deprecated `optionalUnityReferences` from test `.asmdef` files
+
+### Documentation
+- Added `resources/editor-fixes-and-scene-setup.md` documenting all Editor integration learnings
+- Updated `known-issues.md` with resolved issues
+
 ## [2026-02-09] Phase 4, Batch 1
 - T016: Play mode tests for core gameplay (PlayerController, ScoreManager, ObstacleSpawner, GameState) — DONE
 - T017: Edit mode tests for ScriptableObjects and ObjectPool utility — DONE

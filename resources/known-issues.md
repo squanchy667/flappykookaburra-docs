@@ -6,8 +6,26 @@ Active bugs, limitations, and workarounds for FlappyKookaburra.
 
 ## Active Issues
 
-_No known issues yet._
+- **Editor-only tasks incomplete** — T012 (animations), T015 (obstacle art sprites), T019 (WebGL build) have code infrastructure but require Unity Editor to create binary assets (animation clips, sprite imports, build output). Marked `DONE*`.
 
 ## Resolved
 
-_None yet._
+### Invisible pipe obstacles
+- **Symptom**: Bird flies forever without encountering any obstacles
+- **Cause**: Pipe sprite (32×256px at 64ppu = 4 world units) was not scaled to match `ObstaclePair._pipeHeight = 20f`. Pipes were positioned at y=±12, entirely outside the camera's visible range (y=-5 to y=5)
+- **Fix**: Scaled pipe transforms to `(3, 5, 1)` in `GameSetup.cs` so sprites cover 20 world units vertically and 1.5 units wide
+
+### No ground/ceiling death boundary
+- **Symptom**: Bird can fly above screen or fall below screen without dying
+- **Cause**: `PlayerController.Die()` triggers on `OnCollisionEnter2D` but no colliders existed outside the visible screen area
+- **Fix**: Added Ground (y=-6) and Ceiling (y=6) GameObjects with `BoxCollider2D` in `GameSetup.cs`
+
+### Missing Unity packages
+- **Symptom**: Compile errors on first Editor open
+- **Cause**: `manifest.json` missing `com.unity.ugui`, `com.unity.textmeshpro`, `com.unity.test-framework`
+- **Fix**: Added packages to manifest manually
+
+### Test assembly can't reference game code
+- **Symptom**: Test files can't access `GameManager`, `PlayerController`, etc.
+- **Cause**: No explicit game `.asmdef` — tests can't reference implicit `Assembly-CSharp`
+- **Fix**: Created `Assets/Scripts/FlappyKookaburra.asmdef` for the game assembly

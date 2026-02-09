@@ -25,6 +25,7 @@
 * [Tech Stack](resources/tech-stack.md)
 * [Changelog](resources/changelog.md)
 * [Known Issues](resources/known-issues.md)
+* [Editor Fixes & Scene Setup](resources/editor-fixes-and-scene-setup.md)
 
 ## Testing
 
