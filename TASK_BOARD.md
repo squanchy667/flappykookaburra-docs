@@ -39,12 +39,12 @@ Each task specifies a recommended agent type. When starting work, spin up an age
 
 | ID | Task | Agent Type | Depends On | Status |
 |----|------|-----------|------------|--------|
-| T010 | [Difficulty Manager](tasks/phase-3/T010-difficulty-manager.md) | gameplay-agent | T002, T003, T007, T008 | PENDING |
-| T011 | [Audio Manager](tasks/phase-3/T011-audio-manager.md) | systems-agent | T002, T007 | PENDING |
-| T012 | [Kookaburra Animations](tasks/phase-3/T012-kookaburra-animations.md) | art-agent | T006 | PENDING |
-| T013 | [UI Polish and Styling](tasks/phase-3/T013-ui-polish.md) | ui-agent | T009 | PENDING |
-| T014 | [Background Art and Parallax](tasks/phase-3/T014-background-and-parallax.md) | art-agent | T006, T008 | PENDING |
-| T015 | [Obstacle Art (Eucalyptus Trees)](tasks/phase-3/T015-obstacle-art.md) | art-agent | T008 | PENDING |
+| T010 | [Difficulty Manager](tasks/phase-3/T010-difficulty-manager.md) | gameplay-agent | T002, T003, T007, T008 | DONE |
+| T011 | [Audio Manager](tasks/phase-3/T011-audio-manager.md) | systems-agent | T002, T007 | DONE |
+| T012 | [Kookaburra Animations](tasks/phase-3/T012-kookaburra-animations.md) | art-agent | T006 | DONE |
+| T013 | [UI Polish and Styling](tasks/phase-3/T013-ui-polish.md) | ui-agent | T009 | DONE |
+| T014 | [Background Art and Parallax](tasks/phase-3/T014-background-and-parallax.md) | art-agent | T006, T008 | DONE |
+| T015 | [Obstacle Art (Eucalyptus Trees)](tasks/phase-3/T015-obstacle-art.md) | art-agent | T008 | DONE* |
 
 ## Phase 4 — Production
 

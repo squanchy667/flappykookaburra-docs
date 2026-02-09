@@ -6,6 +6,16 @@ All notable changes to FlappyKookaburra will be documented in this file.
 
 <!-- Entries added automatically by /sync-docs and /execute-phase -->
 
+## [2026-02-09] Phase 3, Batch 1
+- T010: Difficulty manager with AnimationCurve-based progression — DONE
+- T011: Audio manager singleton with SFX/ambient support — DONE
+- T013: UI polish with fade-in, score punch effect, new high score indicator — DONE
+- T014: Parallax scrolling layer system for backgrounds — DONE
+- T015: Obstacle art directories (sprites require Unity Editor) — DONE*
+
+## [2026-02-09] Phase 3, Batch 2
+- T012: Kookaburra animation integration with Animator triggers — DONE
+
 ## [2026-02-09] Phase 1, Batch 1
 - T001: Unity project setup with folder structure — DONE
 
