@@ -6,6 +6,15 @@ All notable changes to FlappyKookaburra will be documented in this file.
 
 <!-- Entries added automatically by /sync-docs and /execute-phase -->
 
+## [2026-02-09] Phase 4, Batch 1
+- T016: Play mode tests for core gameplay (PlayerController, ScoreManager, ObstacleSpawner, GameState) — DONE
+- T017: Edit mode tests for ScriptableObjects and ObjectPool utility — DONE
+- T018: Performance optimization (Camera.main caching, null guards, FrameRateManager) — DONE
+- T020: Final polish with screen shake, particle spawner, grace period — DONE
+
+## [2026-02-09] Phase 4, Batch 2
+- T019: WebGL build script and configuration (actual build requires Unity Editor) — DONE*
+
 ## [2026-02-09] Phase 3, Batch 1
 - T010: Difficulty manager with AnimationCurve-based progression — DONE
 - T011: Audio manager singleton with SFX/ambient support — DONE

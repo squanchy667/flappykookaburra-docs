@@ -50,11 +50,11 @@ Each task specifies a recommended agent type. When starting work, spin up an age
 
 | ID | Task | Agent Type | Depends On | Status |
 |----|------|-----------|------------|--------|
-| T016 | [Play Mode Tests](tasks/phase-4/T016-play-mode-tests.md) | test-agent | T006, T007, T008 | PENDING |
-| T017 | [Edit Mode Tests](tasks/phase-4/T017-edit-mode-tests.md) | test-agent | T003 | PENDING |
-| T018 | [Performance Optimization](tasks/phase-4/T018-performance-optimization.md) | systems-agent | T008, T014 | PENDING |
-| T019 | [WebGL Build and Deployment](tasks/phase-4/T019-webgl-build-and-deploy.md) | devops-agent | T016, T017, T018, T020 | PENDING |
-| T020 | [Final Polish and Tuning](tasks/phase-4/T020-final-polish-and-tuning.md) | gameplay-agent | T010, T011, T012, T013, T014, T015 | PENDING |
+| T016 | [Play Mode Tests](tasks/phase-4/T016-play-mode-tests.md) | test-agent | T006, T007, T008 | DONE |
+| T017 | [Edit Mode Tests](tasks/phase-4/T017-edit-mode-tests.md) | test-agent | T003 | DONE |
+| T018 | [Performance Optimization](tasks/phase-4/T018-performance-optimization.md) | systems-agent | T008, T014 | DONE |
+| T019 | [WebGL Build and Deployment](tasks/phase-4/T019-webgl-build-and-deploy.md) | devops-agent | T016, T017, T018, T020 | DONE* |
+| T020 | [Final Polish and Tuning](tasks/phase-4/T020-final-polish-and-tuning.md) | gameplay-agent | T010, T011, T012, T013, T014, T015 | DONE |
 
 ---
 
