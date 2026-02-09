@@ -33,3 +33,32 @@
 ## Task Board
 
 * [Task Board](TASK_BOARD.md)
+* [Development Agents](development-agents.md)
+
+### Phase 1 — Foundation
+* [T001: Unity Project Setup](tasks/phase-1/T001-unity-project-setup.md)
+* [T002: GameManager Singleton](tasks/phase-1/T002-game-manager-singleton.md)
+* [T003: ScriptableObject Definitions](tasks/phase-1/T003-scriptable-object-definitions.md)
+* [T004: Object Pool Utility](tasks/phase-1/T004-object-pool.md)
+* [T005: Camera Setup and World Bounds](tasks/phase-1/T005-camera-and-bounds.md)
+
+### Phase 2 — Core Gameplay
+* [T006: Player Controller](tasks/phase-2/T006-player-controller.md)
+* [T007: Score Manager](tasks/phase-2/T007-score-manager.md)
+* [T008: Obstacle Spawner](tasks/phase-2/T008-obstacle-spawner.md)
+* [T009: Basic UI](tasks/phase-2/T009-basic-ui.md)
+
+### Phase 3 — Polish
+* [T010: Difficulty Manager](tasks/phase-3/T010-difficulty-manager.md)
+* [T011: Audio Manager](tasks/phase-3/T011-audio-manager.md)
+* [T012: Kookaburra Animations](tasks/phase-3/T012-kookaburra-animations.md)
+* [T013: UI Polish](tasks/phase-3/T013-ui-polish.md)
+* [T014: Background and Parallax](tasks/phase-3/T014-background-and-parallax.md)
+* [T015: Obstacle Art](tasks/phase-3/T015-obstacle-art.md)
+
+### Phase 4 — Production
+* [T016: Play Mode Tests](tasks/phase-4/T016-play-mode-tests.md)
+* [T017: Edit Mode Tests](tasks/phase-4/T017-edit-mode-tests.md)
+* [T018: Performance Optimization](tasks/phase-4/T018-performance-optimization.md)
+* [T019: WebGL Build and Deploy](tasks/phase-4/T019-webgl-build-and-deploy.md)
+* [T020: Final Polish and Tuning](tasks/phase-4/T020-final-polish-and-tuning.md)
