@@ -63,3 +63,20 @@
 * [T018: Performance Optimization](tasks/phase-4/T018-performance-optimization.md)
 * [T019: WebGL Build and Deploy](tasks/phase-4/T019-webgl-build-and-deploy.md)
 * [T020: Final Polish and Tuning](tasks/phase-4/T020-final-polish-and-tuning.md)
+
+### Phase 5 — Art & Animation Overhaul
+* [T030: DOTween Installation](tasks/phase-5/T030-dotween-installation.md)
+* [T031: Bird Sprite Rigging](tasks/phase-5/T031-bird-sprite-rigging.md)
+* [T032: Bird Animator Rework](tasks/phase-5/T032-bird-animator-rework.md)
+* [T033: Obstacle Modularization](tasks/phase-5/T033-obstacle-modularization.md)
+* [T034: Environment Art Enhancement](tasks/phase-5/T034-environment-art.md)
+* [T035: Art Integration](tasks/phase-5/T035-art-integration.md)
+
+### Phase 6 — UI Premium Polish
+* [T036: Typography and Color System](tasks/phase-6/T036-typography-and-colors.md)
+* [T037: Medal System and Sprite Score](tasks/phase-6/T037-medal-system.md)
+* [T038: Game Over Choreography](tasks/phase-6/T038-game-over-choreography.md)
+* [T039: Title Screen Polish](tasks/phase-6/T039-title-screen-polish.md)
+* [T040: Death Sequence Enhancement](tasks/phase-6/T040-death-sequence.md)
+* [T041: Button Styling and HUD Polish](tasks/phase-6/T041-button-styling.md)
+* [T042: UI Integration and Visual QA](tasks/phase-6/T042-ui-integration.md)
