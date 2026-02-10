@@ -8,6 +8,12 @@ Active bugs, limitations, and workarounds for FlappyKookaburra.
 
 - **Editor-only tasks incomplete** — T012 (animations), T015 (obstacle art sprites), T019 (WebGL build) have code infrastructure but require Unity Editor to create binary assets (animation clips, sprite imports, build output). Marked `DONE*`.
 
+- **Bird sprite sizing** — The Kookaburra.png (784×1168px) imports at PPU 100 which makes it ~7.8 world units wide — too large for the game. Needs PPU adjustment in Unity Editor (try PPU 400-600) or scale the prefab transform down.
+
+- **Sprite-sheet animation not wired** — A 5-frame animation sprite sheet (animation.jpg, 832×1248px) exists at `Assets/Sprites/Kookaburra/kookaburra-animation-ref.jpg` but is a JPG (no alpha channel). To use it: (1) recreate as PNG with transparency, (2) slice into 5 frames in Unity Sprite Editor, (3) create sprite-swap animation clips via Animation window. This requires manual Unity Editor work.
+
+- **Pipe/background proportions** — Real art assets (Pipe.png, backgrounds, Ground.png) may need PPU and transform scale adjustments in the Unity Editor to match the game's camera orthographic size (5 units).
+
 ## Resolved
 
 ### Invisible pipe obstacles

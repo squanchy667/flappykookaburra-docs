@@ -6,6 +6,37 @@ All notable changes to FlappyKookaburra will be documented in this file.
 
 <!-- Entries added automatically by /sync-docs and /execute-phase -->
 
+## [2026-02-10] Phase 5-6: Premium Visual Upgrade
+
+### Phase 5 — Art & Animation Overhaul (T030-T035)
+- T030: Custom DOTween-compatible tweening library (Assets/Plugins/DOTween/) — DONE
+- T031: Bird sprite integration with real pixel art Kookaburra — DONE
+- T032: Scale-based squash/stretch animator (Idle, Flap, Glide, Die) — DONE
+- T033: Obstacle art — real eucalyptus pipe sprites — DONE
+- T034: Environment art — Australian outback backgrounds (far mountains, near trees, ground) — DONE
+- T035: Art integration and GameSetup overhaul — DONE
+
+### Phase 6 — UI Premium Polish (T036-T042)
+- T036: UIColorPalette ScriptableObject with themed colors — DONE
+- T037: MedalConfig SO + MedalDisplay + SpriteScoreDisplay — DONE
+- T038: GameOverSequence with DOTween choreography (slide, count-up, medal pop) — DONE
+- T039: TitleScreenAnimator (logo drop, bob, tap pulse, exit) — DONE
+- T040: DeathSequence (screen flash, camera shake, slow-mo) — DONE
+- T041: ButtonAnimator (IPointerDown/Up with DOTween feedback) — DONE
+- T042: UI integration — UIManager wired to all premium systems — DONE
+
+### Infrastructure
+- Custom DOTween library with Tween, Sequence, easing functions, extension methods
+- DOTween.asmdef for assembly isolation + FlappyKookaburra.asmdef reference
+- DOTweenInitializer with RuntimeInitializeOnLoadMethod auto-init
+- 2 specialized agents: art-rigging-agent, ui-premium-agent
+- 13 task specs in docs repo (phase-5 and phase-6)
+
+### Known Limitations
+- Bird sprite is single-frame PNG with scale animation; the 5-frame animation sprite sheet (animation.jpg) needs manual Unity Editor work to slice and wire as sprite-swap animation
+- Pixel art sprites need PPU tuning in Unity Editor to get correct size/proportions
+- Real art assets (Kookaburra.png, Pipe.png, backgrounds, Ground.png) are in the project but need manual Editor adjustment for sizing
+
 ## [2026-02-09] Editor Integration Fixes
 
 ### Bug Fixes
